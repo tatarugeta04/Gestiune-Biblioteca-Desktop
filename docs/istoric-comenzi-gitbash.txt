@@ -1,0 +1,218 @@
+    1  git config--global user.name"Tataru Georgeta
+    2  git config--global user.email"tatarugeta04@gmail.com"
+    3  git config--global--list
+    4  git config--global user.name "Tataru Georgeta"
+    5  git config--global user.email"tatarugeta04@gmail.com"
+    6  git config --global user.name "Tataru Georgeta"
+    7  git config --global user.email "tatarugeta04@gmail.com"
+    8  git config --global --list
+    9  notepad ~/.bashrc
+   10  notepad ~/.bashrc
+   11  notepad ~/.bashrc
+   12  notepad ~/.bashrc
+   13  notepad ~/.bashrc
+   14  notepad ~/.bashrc
+   15  git --version
+   16  git config --global user.name "Tataru Georgeta"
+   17  git config --global user.email "tatarugeta04@gmail.com"
+   18  git config --list
+   19  git init
+   20  git status
+   21  git init
+   22  git status
+   23  cd ~/Desktop/ProiectGit
+   24  pwd
+   25  ls ~/Desktop
+   26  ls ~
+   27  cd ~/Desktop/Laborator1
+   28  cd ~/Desktop/Laaborator 1
+   29  mkdir ~/Desktop/ProiectGit
+   30  pwd
+   31  mkdir -p ~/Desktop/ProiectGit
+   32  cd ~/Desktope/ProiectGit
+   33  mkdir ProiectGit
+   34  cd ProiectGit
+   35  pwd
+   36  git init
+   37  git status
+   38  git status
+   39  git add.
+   40  git add .
+   41  git commit -m "Initial commit"
+   42  echo Primul meu proiect Git >README.txt
+   43  git status
+   44  git add README.txt 
+   45  git status
+   46  git commit -m "Initial commit"
+   47  git status
+   48  git log --online
+   49  git remote add origin https://github.com/tatarugeta04/ProiectGit.git
+   50  git push -u origin main
+   51   cd ~/ProiectGit
+   52  notepad README.md
+   53  git add README.md
+   54  git commit -m "Add README"
+   55  git push
+   56  git pull origin main
+   57  cd ~
+   58  git clone https://github.com/tatarugeta04/ProiectGit.git ProiectGit-copie
+   59  cd ProiectGit-copie
+   60  ls
+   61  git log --oneline
+   62  touch test.txt
+   63  git status
+   64  cd ProiectGit
+   65  pwd
+   66  git init
+   67  Git status
+   68  gid add Test.txt
+   69  git add Test.txt
+   70  git add README.txt
+   71  git push -u origin main
+   72  git commit -m "Initial commit"
+   73  git add README.txt
+   74  git status 
+   75  cd ProiectGit
+   76  pwd
+   77  git init
+   78  git status
+   79  git status
+   80  git add .
+   81  git commit -m "Six Seven"
+   82  git push 
+   83  touch Text.txt
+   84  echo "Testul meu aici" > Text.txt
+   85  git add Text.txt
+   86  git commit -m "Am creat si am adaugat"
+   87  git push
+   88  git remote add origin https://github.com/tatarugeta04/ProiectGit~
+   89  git branch -M main
+   90  git push -u origin main 
+   91  cd: "C:\Users\user\Desktop\ProiectGit"
+   92  cd "C:\Users\user\Desktop\ProiectGit"
+   93  git add 
+   94  git add .
+   95  git commit -m "Initial commit"
+   96  git init
+   97  touch test.txt
+   98  git add fisier.txt
+   99  ls
+  100  git init
+  101  touch test.txt
+  102  echo "Initial commit" > test.txt
+  103  git add test.txt
+  104  git commit -m "Am creat"
+  105  git push
+  106  gti config --list
+  107  git config --list
+  108  cd ~/Desktop
+  109  mkdir "Tataru Georgeta P-2521"
+  110  mkdir "To delete"
+  111  rm -r "To delete"
+  112  cd "Tataru Georgeta P-2521"
+  113  git init
+  114  touch 1.txt 2.docx 3.txt 4.txt
+  115  git status
+  116  git add 1.txt
+  117  git add 2.docx
+  118  git status
+  119  git add *.txt
+  120  echo "Asistenta in managementul proiectelor software" > 1.txt
+  121  git commit -m "Planificarea aplicatiilor Desktop, 23.11.2026, CEITI, Tataru Georgeta"
+  122  git init
+  123  pwd
+  124  git init
+  125  git branch -M main
+  126  git add README.md docs/
+  127  ls
+  128  ls
+  129  mv README.md.txt README.md
+  130  ls
+  131  git add README.md docs/ diagrams/ prototype/
+  132  git commit -m "Adauga documentatia initiala"
+  133  git checkout -b adaugare-prototip-diagrame
+  134  git branch
+  135  git branch
+  136  pwd
+  137  git init
+  138  git branch -M main
+  139  ls
+  140  git add README.md docs/ diagrams/ prototype/
+  141  git commit -m "Adauga documentatia initiala"
+  142  pwd
+  143  git init
+  144  git branch -M main
+  145  git add README.md docs/
+  146  git commit -m "Adauga documentatia initiala"
+  147  git remote add origin https://github.com/tatarugeta04/Gestiune-Biblioteca-Desktop.git
+  148  git push -u origin main
+  149  git push -u origin adaugare-prototip-diagrame
+  150  git branch
+  151  git checkout -b adaugare-prototip-diagrame
+  152  git push -u origin adaugare-prototip-diagrame
+  153  ls diagrams/
+  154  git add diagrams/ docs/ prototype/ README.md
+  155  git commit -m "Adauga diagrame UML si documentatia"
+  156  git push
+  157  git add diagrams/
+  158  git commit -m "Adauga diagrame UML si arhitectura"
+  159  git push
+  160  git add diagrams/
+  161  git commit -m "Adauga diagrame UML si arhitectura"
+  162  git push
+  163  mkdir -p docs
+  164  cat > docs/documentatie-tehnica.md <<'EOF'
+# Documentație tehnică — Gestionarea unei biblioteci
+
+## 1. Scopul aplicației
+Aplicația desktop „Gestionarea unei biblioteci” este destinată evidenței cărților și gestionării împrumuturilor și retururilor.
+
+## 2. Funcționalități principale
+- Vizualizarea catalogului de cărți.
+- Căutarea și filtrarea cărților după titlu, autor și disponibilitate.
+- Înregistrarea unei cărți noi.
+- Înregistrarea împrumuturilor.
+- Înregistrarea retururilor.
+- Consultarea istoricului împrumuturilor.
+
+## 3. Interfețele aplicației
+1. Catalogul principal al cărților.
+2. Formularul pentru adăugarea unei cărți noi.
+3. Fereastra pentru înregistrarea unui împrumut sau retur.
+
+## 4. Arhitectura modulară
+Aplicația este organizată în trei straturi:
+
+- Interfața grafică (UI): afișează informațiile și preia acțiunile utilizatorului.
+- Logica aplicației: gestionează cărțile, verifică disponibilitatea și procesează împrumuturile și retururile.
+- Stratul de date: păstrează informațiile despre cărți, cititori și împrumuturi.
+
+## 5. Diagrame
+Diagrama UML a cazurilor de utilizare și diagrama arhitecturii modulare sunt păstrate în directorul diagrams/.
+
+## 6. Prototip
+Prototipul interactiv este realizat în Figma. Linkul de acces va fi adăugat în README.md.
+
+EOF
+
+  165  ls docs/
+  166  git checkout main
+  167  git pull origin main
+  168  git add docs/
+  169  git commit -m "Adauga documentatia tehnica"
+  170  git push origin main
+  171  git status
+  172  ls prototype/
+  173  git diff -- README.md
+  174  git branch
+  175  git status
+  176  git checkout adaugare-prototip-diagrame
+  177  git status
+  178  git add -A README.md prototype/
+  179  git status
+  180  git commit -m "Adauga prototipul si actualizeaza README"
+  181  git push origin adaugare-prototip-diagrame
+  182  git checkout main
+  183  git pull origin main
+  184  git status
+  185  history > docs/istoric-comenzi-gitbash.txt
